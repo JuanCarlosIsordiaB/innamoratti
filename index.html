@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Innamoratti | Focaccia & Café</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Patrick+Hand&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                wine: '#5e2025',
+                wineHover: '#4a191d',
+                cream: '#f9d6ac',
+                creamDark: '#efc085',
+                creamLight: '#fdf6e9',
+                white: '#ffffff',
+              }
+            },
+            fontFamily: {
+              sans: ['Quicksand', 'sans-serif'],
+              display: ['Fredoka', 'sans-serif'],
+              hand: ['Patrick Hand', 'cursive'],
+            },
+            boxShadow: {
+              'cartoon': '4px 4px 0px 0px #5e2025',
+              'cartoon-sm': '2px 2px 0px 0px #5e2025',
+              'cartoon-lg': '8px 8px 0px 0px #5e2025',
+              'cartoon-cream': '4px 4px 0px 0px #f9d6ac',
+              'cartoon-reverse': '-4px 4px 0px 0px #5e2025',
+            },
+            borderWidth: {
+              '3': '3px',
+            },
+            animation: {
+              'float': 'float 6s ease-in-out infinite',
+              'wiggle': 'wiggle 1s ease-in-out infinite',
+              'bounce-slow': 'bounce 3s infinite',
+              'pop': 'pop 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-10px)' },
+              },
+              wiggle: {
+                '0%, 100%': { transform: 'rotate(-3deg)' },
+                '50%': { transform: 'rotate(3deg)' },
+              },
+              pop: {
+                '0%': { transform: 'scale(0.5)', opacity: '0' },
+                '100%': { transform: 'scale(1)', opacity: '1' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        -webkit-font-smoothing: antialiased;
+        background-image: radial-gradient(#7e3036 1.5px, transparent 1.5px); /* Subtle dot pattern */
+        background-size: 24px 24px;
+        background-color: #5e2025;
+        color: #f9d6ac; /* Brand Cream default text */
+      }
+      .text-outline {
+        text-shadow: 
+          -2px -2px 0 #5e2025,  
+           2px -2px 0 #5e2025,
+          -2px  2px 0 #5e2025,
+           2px  2px 0 #5e2025;
+      }
+      .text-outline-cream {
+        text-shadow: 
+          -2px -2px 0 #f9d6ac,  
+           2px -2px 0 #f9d6ac,
+          -2px  2px 0 #f9d6ac,
+           2px  2px 0 #f9d6ac;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="selection:bg-brand-cream selection:text-brand-wine">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
